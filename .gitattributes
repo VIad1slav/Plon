@@ -1,0 +1,4 @@
+* text=auto
+# Скрипты запуска Windows должны оставаться с CRLF
+*.bat text eol=crlf
+*.ps1 text eol=crlf

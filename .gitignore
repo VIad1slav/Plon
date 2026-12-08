@@ -1,0 +1,26 @@
+# Зависимости и сборки
+node_modules/
+dist/
+coverage/
+*.log
+
+# Локальные настройки и секреты
+.env
+.env.local
+
+# Локальная база и загруженные файлы
+backend/.pglite/
+backend/.pgdata/
+backend/storage/
+
+# Материалы диплома (не код)
+backup/
+*.pdf
+*.pptx
+*.docx
+~$*
+
+# Системное
+.DS_Store
+Thumbs.db
+desktop.ini

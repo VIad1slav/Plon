@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: plon
+      POSTGRES_PASSWORD: plon
+      POSTGRES_DB: plon
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U plon -d plon"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      DB_DRIVER: postgres
+      DATABASE_URL: postgres://plon:plon@db:5432/plon
+      JWT_SECRET: ${JWT_SECRET:?Задайте JWT_SECRET, например: openssl rand -base64 48}
+      CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:3000}
+      PORT: "3000"
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./backend/storage:/app/backend/storage
+
+volumes:
+  pgdata:

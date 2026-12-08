@@ -1,0 +1,1349 @@
+{
+  "note": "Демо-каталог Plon, собранный из данных дизайна: src/app/data/products.ts, экран склада фермера и фильтр категорий.",
+  "currency": "PLN",
+  "categories": [
+    {
+      "slug": "vegetables-fruits",
+      "icon": "🥕",
+      "sortOrder": 0,
+      "nameI18n": {
+        "PL": "Warzywa i Owoce",
+        "UA": "Овочі та фрукти",
+        "RU": "Овощи и Фрукты",
+        "EN": "Vegetables & Fruits"
+      }
+    },
+    {
+      "slug": "meat-fish",
+      "icon": "🥩",
+      "sortOrder": 1,
+      "nameI18n": {
+        "PL": "Mięso i Ryby",
+        "UA": "М'ясо та риба",
+        "RU": "Мясо и Рыба",
+        "EN": "Meat & Fish"
+      }
+    },
+    {
+      "slug": "dairy-eggs",
+      "icon": "🥛",
+      "sortOrder": 2,
+      "nameI18n": {
+        "PL": "Nabiał i Jajka",
+        "UA": "Молочні продукти та яйця",
+        "RU": "Молочка и Яйца",
+        "EN": "Dairy & Eggs"
+      }
+    },
+    {
+      "slug": "bakery",
+      "icon": "🍞",
+      "sortOrder": 3,
+      "nameI18n": {
+        "PL": "Pieczywo",
+        "UA": "Хлібобулочні вироби",
+        "RU": "Выпечка",
+        "EN": "Bakery"
+      }
+    },
+    {
+      "slug": "dry-goods",
+      "icon": "🌾",
+      "sortOrder": 4,
+      "nameI18n": {
+        "PL": "Produkty suche",
+        "UA": "Бакалія",
+        "RU": "Бакалея",
+        "EN": "Dry Goods"
+      }
+    },
+    {
+      "slug": "beverages",
+      "icon": "🥤",
+      "sortOrder": 5,
+      "nameI18n": {
+        "PL": "Napoje",
+        "UA": "Напої",
+        "RU": "Напитки",
+        "EN": "Beverages"
+      }
+    },
+    {
+      "slug": "herbs-spices",
+      "icon": "🌿",
+      "sortOrder": 6,
+      "nameI18n": {
+        "PL": "Zioła i Przyprawy",
+        "UA": "Трави та спеції",
+        "RU": "Травы и Специи",
+        "EN": "Herbs & Spices"
+      }
+    },
+    {
+      "slug": "oils-fats",
+      "icon": "🫒",
+      "sortOrder": 7,
+      "nameI18n": {
+        "PL": "Oleje i Tłuszcze",
+        "UA": "Олії та жири",
+        "RU": "Масла и Жиры",
+        "EN": "Oils & Fats"
+      }
+    },
+    {
+      "slug": "sauces-condiments",
+      "icon": "🧂",
+      "sortOrder": 8,
+      "nameI18n": {
+        "PL": "Sosy i Dodatki",
+        "UA": "Соуси та приправи",
+        "RU": "Соусы и Приправы",
+        "EN": "Sauces & Condiments"
+      }
+    },
+    {
+      "slug": "frozen",
+      "icon": "🧊",
+      "sortOrder": 9,
+      "nameI18n": {
+        "PL": "Produkty mrożone",
+        "UA": "Заморожені продукти",
+        "RU": "Замороженные продукты",
+        "EN": "Frozen Products"
+      }
+    },
+    {
+      "slug": "seafood",
+      "icon": "🦐",
+      "sortOrder": 10,
+      "nameI18n": {
+        "PL": "Owoce morza",
+        "UA": "Морепродукти",
+        "RU": "Морепродукты",
+        "EN": "Seafood"
+      }
+    },
+    {
+      "slug": "cheese",
+      "icon": "🧀",
+      "sortOrder": 11,
+      "nameI18n": {
+        "PL": "Sery",
+        "UA": "Сири",
+        "RU": "Сыры",
+        "EN": "Cheeses"
+      }
+    },
+    {
+      "slug": "pasta-grains",
+      "icon": "🍝",
+      "sortOrder": 12,
+      "nameI18n": {
+        "PL": "Makarony i Kasze",
+        "UA": "Макаронні вироби та крупи",
+        "RU": "Макароны и Крупы",
+        "EN": "Pasta & Grains"
+      }
+    },
+    {
+      "slug": "canned",
+      "icon": "🥫",
+      "sortOrder": 13,
+      "nameI18n": {
+        "PL": "Przetwory i Konserwy",
+        "UA": "Консервовані продукти",
+        "RU": "Консервы",
+        "EN": "Canned Goods"
+      }
+    },
+    {
+      "slug": "snacks",
+      "icon": "🥨",
+      "sortOrder": 14,
+      "nameI18n": {
+        "PL": "Przekąski",
+        "UA": "Закуски",
+        "RU": "Закуски",
+        "EN": "Snacks"
+      }
+    },
+    {
+      "slug": "desserts",
+      "icon": "🍰",
+      "sortOrder": 15,
+      "nameI18n": {
+        "PL": "Desery",
+        "UA": "Десерти",
+        "RU": "Десерты",
+        "EN": "Desserts"
+      }
+    },
+    {
+      "slug": "alcohol",
+      "icon": "🍷",
+      "sortOrder": 16,
+      "nameI18n": {
+        "PL": "Alkohol",
+        "UA": "Алкаголь",
+        "RU": "Алкоголь",
+        "EN": "Alcohol"
+      }
+    },
+    {
+      "slug": "organic",
+      "icon": "🌱",
+      "sortOrder": 17,
+      "nameI18n": {
+        "PL": "Produkty BIO",
+        "UA": "Органічні продукти",
+        "RU": "Органические продукты",
+        "EN": "Organic Products"
+      }
+    }
+  ],
+  "suppliers": [
+    {
+      "code": "gospodarstwo-nowak",
+      "name": "Gospodarstwo Nowak",
+      "city": "Grójec",
+      "isLocal": true
+    },
+    {
+      "code": "ekobio-warzywa",
+      "name": "EkoBio Warzywa",
+      "city": "Błonie",
+      "isLocal": true
+    },
+    {
+      "code": "import-fresh-polska",
+      "name": "Import Fresh Polska",
+      "city": "Warszawa",
+      "isLocal": false
+    },
+    {
+      "code": "drob-polski-sa",
+      "name": "Drób Polski SA",
+      "city": "Konin",
+      "isLocal": false
+    },
+    {
+      "code": "ocean-fresh-import",
+      "name": "Ocean Fresh Import",
+      "city": "Gdynia",
+      "isLocal": false
+    },
+    {
+      "code": "mieso-premium-sp-z-o-o",
+      "name": "Mięso Premium Sp. z o.o.",
+      "city": "Sochaczew",
+      "isLocal": true
+    },
+    {
+      "code": "mleczarnia-lowicka",
+      "name": "Mleczarnia Łowicka",
+      "city": "Łowicz",
+      "isLocal": true
+    },
+    {
+      "code": "ferma-jajeczna-kogutek",
+      "name": "Ferma Jajeczna Kogutek",
+      "city": "Radom",
+      "isLocal": true
+    },
+    {
+      "code": "wloskie-smaki",
+      "name": "Włoskie Smaki",
+      "city": "Warszawa",
+      "isLocal": false
+    },
+    {
+      "code": "piekarnia-staropolska",
+      "name": "Piekarnia Staropolska",
+      "city": "Warszawa",
+      "isLocal": true
+    },
+    {
+      "code": "francuska-piekarnia",
+      "name": "Francuska Piekarnia",
+      "city": "Warszawa",
+      "isLocal": false
+    },
+    {
+      "code": "mlyn-polski",
+      "name": "Młyn Polski",
+      "city": "Kutno",
+      "isLocal": true
+    },
+    {
+      "code": "import-grains",
+      "name": "Import Grains",
+      "city": "Gdańsk",
+      "isLocal": false
+    },
+    {
+      "code": "oleje-polskie",
+      "name": "Oleje Polskie",
+      "city": "Kruszwica",
+      "isLocal": true
+    },
+    {
+      "code": "przyprawy-swiata",
+      "name": "Przyprawy Świata",
+      "city": "Kraków",
+      "isLocal": false
+    },
+    {
+      "code": "cukrownia-polska",
+      "name": "Cukrownia Polska",
+      "city": "Łochów",
+      "isLocal": true
+    }
+  ],
+  "products": [
+    {
+      "key": "p1",
+      "sku": "PLN-P1",
+      "name": "Ziemniaki Myte",
+      "nameI18n": {
+        "PL": "Ziemniaki Myte",
+        "UA": "Картопля Мита",
+        "RU": "Картофель Мытый",
+        "EN": "Washed Potatoes"
+      },
+      "emoji": "🥔",
+      "category": "vegetables-fruits",
+      "unit": "kg",
+      "barcode": "5901000000005",
+      "tags": [
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "gospodarstwo-nowak",
+        "price": 2.5,
+        "stock": 500
+      }
+    },
+    {
+      "key": "p2",
+      "sku": "PLN-P2",
+      "name": "Pomidory Malinowe",
+      "nameI18n": {
+        "PL": "Pomidory Malinowe",
+        "UA": "Томати Малинові",
+        "RU": "Томаты Малиновые",
+        "EN": "Raspberry Tomatoes"
+      },
+      "emoji": "🍅",
+      "category": "vegetables-fruits",
+      "unit": "kg",
+      "barcode": "5901000000012",
+      "tags": [
+        "ai-recommended",
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "ekobio-warzywa",
+        "price": 12.5,
+        "stock": 120
+      }
+    },
+    {
+      "key": "p3",
+      "sku": "PLN-P3",
+      "name": "Cebula Żółta",
+      "nameI18n": {
+        "PL": "Cebula Żółta",
+        "UA": "Цибуля Жовта",
+        "RU": "Лук Репчатый",
+        "EN": "Yellow Onions"
+      },
+      "emoji": "🧅",
+      "category": "vegetables-fruits",
+      "unit": "kg",
+      "barcode": "5901000000029",
+      "tags": [],
+      "offer": {
+        "supplier": "gospodarstwo-nowak",
+        "price": 3.2,
+        "stock": 300
+      }
+    },
+    {
+      "key": "p4",
+      "sku": "PLN-P4",
+      "name": "Czosnek Polski",
+      "nameI18n": {
+        "PL": "Czosnek Polski",
+        "UA": "Часник Польський",
+        "RU": "Чеснок Польский",
+        "EN": "Polish Garlic"
+      },
+      "emoji": "🧄",
+      "category": "vegetables-fruits",
+      "unit": "kg",
+      "barcode": "5901000000036",
+      "tags": [],
+      "offer": {
+        "supplier": "gospodarstwo-nowak",
+        "price": 18,
+        "stock": 80
+      }
+    },
+    {
+      "key": "p5",
+      "sku": "PLN-P5",
+      "name": "Sałata Lodowa",
+      "nameI18n": {
+        "PL": "Sałata Lodowa",
+        "UA": "Салат Айсберг",
+        "RU": "Салат Айсберг",
+        "EN": "Iceberg Lettuce"
+      },
+      "emoji": "🥬",
+      "category": "vegetables-fruits",
+      "unit": "szt",
+      "barcode": "5901000000043",
+      "tags": [
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "ekobio-warzywa",
+        "price": 4.5,
+        "stock": 150
+      }
+    },
+    {
+      "key": "p6",
+      "sku": "PLN-P6",
+      "name": "Papryka Czerwona",
+      "nameI18n": {
+        "PL": "Papryka Czerwona",
+        "UA": "Перець Червоний",
+        "RU": "Перец Красный",
+        "EN": "Red Bell Pepper"
+      },
+      "emoji": "🫑",
+      "category": "vegetables-fruits",
+      "unit": "kg",
+      "barcode": "5901000000050",
+      "tags": [
+        "ai-recommended"
+      ],
+      "offer": {
+        "supplier": "ekobio-warzywa",
+        "price": 14,
+        "stock": 90
+      }
+    },
+    {
+      "key": "p7",
+      "sku": "PLN-P7",
+      "name": "Cytryny",
+      "nameI18n": {
+        "PL": "Cytryny",
+        "UA": "Лимони",
+        "RU": "Лимоны",
+        "EN": "Lemons"
+      },
+      "emoji": "🍋",
+      "category": "vegetables-fruits",
+      "unit": "kg",
+      "barcode": "5901000000067",
+      "tags": [
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "import-fresh-polska",
+        "price": 8.5,
+        "stock": 200
+      }
+    },
+    {
+      "key": "p8",
+      "sku": "PLN-P8",
+      "name": "Pierś z Kurczaka",
+      "nameI18n": {
+        "PL": "Pierś z Kurczaka",
+        "UA": "Куряча Грудка",
+        "RU": "Куриная Грудка",
+        "EN": "Chicken Breast"
+      },
+      "emoji": "🍗",
+      "category": "meat-fish",
+      "unit": "kg",
+      "barcode": "5901000000074",
+      "tags": [
+        "ai-recommended",
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "drob-polski-sa",
+        "price": 24.9,
+        "stock": 180
+      }
+    },
+    {
+      "key": "p9",
+      "sku": "PLN-P9",
+      "name": "Łosoś Norweski",
+      "nameI18n": {
+        "PL": "Łosoś Norweski",
+        "UA": "Норвезький Лосось",
+        "RU": "Норвежский Лосось",
+        "EN": "Norwegian Salmon"
+      },
+      "emoji": "🐟",
+      "category": "meat-fish",
+      "unit": "kg",
+      "barcode": "5901000000081",
+      "tags": [
+        "ai-recommended"
+      ],
+      "offer": {
+        "supplier": "ocean-fresh-import",
+        "price": 89.9,
+        "stock": 45
+      }
+    },
+    {
+      "key": "p10",
+      "sku": "PLN-P10",
+      "name": "Schab Wieprzowy",
+      "nameI18n": {
+        "PL": "Schab Wieprzowy",
+        "UA": "Свинна Корейка",
+        "RU": "Свиная Корейка",
+        "EN": "Pork Loin"
+      },
+      "emoji": "🥩",
+      "category": "meat-fish",
+      "unit": "kg",
+      "barcode": "5901000000098",
+      "tags": [],
+      "offer": {
+        "supplier": "mieso-premium-sp-z-o-o",
+        "price": 32,
+        "stock": 120
+      }
+    },
+    {
+      "key": "p11",
+      "sku": "PLN-P11",
+      "name": "Krewetki Tygrysie",
+      "nameI18n": {
+        "PL": "Krewetki Tygrysie",
+        "UA": "Креветки Тигрові",
+        "RU": "Креветки Тигровые",
+        "EN": "Tiger Prawns"
+      },
+      "emoji": "🦐",
+      "category": "meat-fish",
+      "unit": "kg",
+      "barcode": "5901000000104",
+      "tags": [],
+      "offer": {
+        "supplier": "ocean-fresh-import",
+        "price": 125,
+        "stock": 30
+      }
+    },
+    {
+      "key": "p12",
+      "sku": "PLN-P12",
+      "name": "Mleko 3.2%",
+      "nameI18n": {
+        "PL": "Mleko 3.2%",
+        "UA": "Молоко 3.2%",
+        "RU": "Молоко 3.2%",
+        "EN": "Milk 3.2%"
+      },
+      "emoji": "🥛",
+      "category": "dairy-eggs",
+      "unit": "L",
+      "barcode": "5901000000111",
+      "tags": [
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "mleczarnia-lowicka",
+        "price": 3.8,
+        "stock": 400
+      }
+    },
+    {
+      "key": "p13",
+      "sku": "PLN-P13",
+      "name": "Śmietana 18%",
+      "nameI18n": {
+        "PL": "Śmietana 18%",
+        "UA": "Сметана 18%",
+        "RU": "Сметана 18%",
+        "EN": "Cream 18%"
+      },
+      "emoji": "🥛",
+      "category": "dairy-eggs",
+      "unit": "L",
+      "barcode": "5901000000128",
+      "tags": [
+        "ai-recommended"
+      ],
+      "offer": {
+        "supplier": "mleczarnia-lowicka",
+        "price": 6.5,
+        "stock": 200
+      }
+    },
+    {
+      "key": "p14",
+      "sku": "PLN-P14",
+      "name": "Jajka L",
+      "nameI18n": {
+        "PL": "Jajka L",
+        "UA": "Яйця L",
+        "RU": "Яйца L",
+        "EN": "Eggs L"
+      },
+      "emoji": "🥚",
+      "category": "dairy-eggs",
+      "unit": "szt",
+      "barcode": "5901000000135",
+      "tags": [
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "ferma-jajeczna-kogutek",
+        "price": 0.85,
+        "stock": 1000
+      }
+    },
+    {
+      "key": "p15",
+      "sku": "PLN-P15",
+      "name": "Ser Mozzarella",
+      "nameI18n": {
+        "PL": "Ser Mozzarella",
+        "UA": "Сир Моцарелла",
+        "RU": "Сыр Моцарелла",
+        "EN": "Mozzarella Cheese"
+      },
+      "emoji": "🧀",
+      "category": "dairy-eggs",
+      "unit": "kg",
+      "barcode": "5901000000142",
+      "tags": [
+        "ai-recommended"
+      ],
+      "offer": {
+        "supplier": "wloskie-smaki",
+        "price": 28,
+        "stock": 80
+      }
+    },
+    {
+      "key": "p16",
+      "sku": "PLN-P16",
+      "name": "Masło Ekstra",
+      "nameI18n": {
+        "PL": "Masło Ekstra",
+        "UA": "Масло Екстра",
+        "RU": "Масло Экстра",
+        "EN": "Extra Butter"
+      },
+      "emoji": "🧈",
+      "category": "dairy-eggs",
+      "unit": "kg",
+      "barcode": "5901000000159",
+      "tags": [],
+      "offer": {
+        "supplier": "mleczarnia-lowicka",
+        "price": 32,
+        "stock": 120
+      }
+    },
+    {
+      "key": "p17",
+      "sku": "PLN-P17",
+      "name": "Chleb Pszenny",
+      "nameI18n": {
+        "PL": "Chleb Pszenny",
+        "UA": "Хліб Пшеничний",
+        "RU": "Хлеб Пшеничный",
+        "EN": "Wheat Bread"
+      },
+      "emoji": "🍞",
+      "category": "bakery",
+      "unit": "szt",
+      "barcode": "5901000000166",
+      "tags": [
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "piekarnia-staropolska",
+        "price": 4.5,
+        "stock": 200
+      }
+    },
+    {
+      "key": "p18",
+      "sku": "PLN-P18",
+      "name": "Bułki Kajzerki",
+      "nameI18n": {
+        "PL": "Bułki Kajzerki",
+        "UA": "Булочки Кайзер",
+        "RU": "Булочки Кайзер",
+        "EN": "Kaiser Rolls"
+      },
+      "emoji": "🥖",
+      "category": "bakery",
+      "unit": "szt",
+      "barcode": "5901000000173",
+      "tags": [
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "piekarnia-staropolska",
+        "price": 0.8,
+        "stock": 500
+      }
+    },
+    {
+      "key": "p19",
+      "sku": "PLN-P19",
+      "name": "Croissant Maślany",
+      "nameI18n": {
+        "PL": "Croissant Maślany",
+        "UA": "Круасан Вершковий",
+        "RU": "Круассан Масляный",
+        "EN": "Butter Croissant"
+      },
+      "emoji": "🥐",
+      "category": "bakery",
+      "unit": "szt",
+      "barcode": "5901000000180",
+      "tags": [
+        "ai-recommended"
+      ],
+      "offer": {
+        "supplier": "francuska-piekarnia",
+        "price": 3.2,
+        "stock": 150
+      }
+    },
+    {
+      "key": "p20",
+      "sku": "PLN-P20",
+      "name": "Mąka Pszenna Typ 500",
+      "nameI18n": {
+        "PL": "Mąka Pszenna Typ 500",
+        "UA": "Борошно Пшеничне Тип 500",
+        "RU": "Мука Пшеничная Тип 500",
+        "EN": "Wheat Flour Type 500"
+      },
+      "emoji": "🌾",
+      "category": "dry-goods",
+      "unit": "kg",
+      "barcode": "5901000000197",
+      "tags": [],
+      "offer": {
+        "supplier": "mlyn-polski",
+        "price": 2.8,
+        "stock": 800
+      }
+    },
+    {
+      "key": "p21",
+      "sku": "PLN-P21",
+      "name": "Ryż Basmati",
+      "nameI18n": {
+        "PL": "Ryż Basmati",
+        "UA": "Рис Басматі",
+        "RU": "Рис Басмати",
+        "EN": "Basmati Rice"
+      },
+      "emoji": "🍚",
+      "category": "dry-goods",
+      "unit": "kg",
+      "barcode": "5901000000203",
+      "tags": [
+        "ai-recommended"
+      ],
+      "offer": {
+        "supplier": "import-grains",
+        "price": 12.5,
+        "stock": 300
+      }
+    },
+    {
+      "key": "p22",
+      "sku": "PLN-P22",
+      "name": "Makaron Penne",
+      "nameI18n": {
+        "PL": "Makaron Penne",
+        "UA": "Паста Пенне",
+        "RU": "Паста Пенне",
+        "EN": "Penne Pasta"
+      },
+      "emoji": "🍝",
+      "category": "dry-goods",
+      "unit": "kg",
+      "barcode": "5901000000210",
+      "tags": [],
+      "offer": {
+        "supplier": "wloskie-smaki",
+        "price": 8.5,
+        "stock": 400
+      }
+    },
+    {
+      "key": "p23",
+      "sku": "PLN-P23",
+      "name": "Olej Rzepakowy",
+      "nameI18n": {
+        "PL": "Olej Rzepakowy",
+        "UA": "Олія Ріпакова",
+        "RU": "Масло Рапсовое",
+        "EN": "Rapeseed Oil"
+      },
+      "emoji": "🫗",
+      "category": "dry-goods",
+      "unit": "L",
+      "barcode": "5901000000227",
+      "tags": [
+        "fast-delivery"
+      ],
+      "offer": {
+        "supplier": "oleje-polskie",
+        "price": 15,
+        "stock": 250
+      }
+    },
+    {
+      "key": "p24",
+      "sku": "PLN-P24",
+      "name": "Sól Morska",
+      "nameI18n": {
+        "PL": "Sól Morska",
+        "UA": "Сіль Морська",
+        "RU": "Соль Морская",
+        "EN": "Sea Salt"
+      },
+      "emoji": "🧂",
+      "category": "dry-goods",
+      "unit": "kg",
+      "barcode": "5901000000234",
+      "tags": [],
+      "offer": {
+        "supplier": "przyprawy-swiata",
+        "price": 6,
+        "stock": 500
+      }
+    },
+    {
+      "key": "p25",
+      "sku": "PLN-P25",
+      "name": "Cukier Biały",
+      "nameI18n": {
+        "PL": "Cukier Biały",
+        "UA": "Цукор Білий",
+        "RU": "Сахар Белый",
+        "EN": "White Sugar"
+      },
+      "emoji": "🍬",
+      "category": "dry-goods",
+      "unit": "kg",
+      "barcode": "5901000000241",
+      "tags": [],
+      "offer": {
+        "supplier": "cukrownia-polska",
+        "price": 3.5,
+        "stock": 600
+      }
+    }
+  ],
+  "demoFarm": {
+    "name": "Gospodarstwo Rolne „Zielone Pola”",
+    "city": "Grodzisk Mazowiecki",
+    "products": [
+      {
+        "name": "Pomidory malinowe",
+        "nameI18n": {
+          "PL": "Pomidory malinowe",
+          "UA": "Помідори малинові",
+          "RU": "Помидоры малиновые",
+          "EN": "Raspberry Tomatoes"
+        },
+        "emoji": "🍅",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 12.5,
+        "stock": 450,
+        "isAvailable": true,
+        "sameAs": "p2"
+      },
+      {
+        "name": "Sałata lodowa",
+        "nameI18n": {
+          "PL": "Sałata lodowa",
+          "UA": "Салат айсберг",
+          "RU": "Салат айсберг",
+          "EN": "Iceberg Lettuce"
+        },
+        "emoji": "🥬",
+        "category": "vegetables-fruits",
+        "unit": "szt",
+        "price": 8,
+        "stock": 320,
+        "isAvailable": true,
+        "sameAs": "p5"
+      },
+      {
+        "name": "Marchew",
+        "nameI18n": {
+          "PL": "Marchew",
+          "UA": "Морква",
+          "RU": "Морковь",
+          "EN": "Carrots"
+        },
+        "emoji": "🥕",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 6.5,
+        "stock": 580,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Ogórki szklarniowe",
+        "nameI18n": {
+          "PL": "Ogórki szklarniowe",
+          "UA": "Огірки тепличні",
+          "RU": "Огурцы тепличные",
+          "EN": "Greenhouse Cucumbers"
+        },
+        "emoji": "🥒",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 9,
+        "stock": 0,
+        "isAvailable": false,
+        "sameAs": null
+      },
+      {
+        "name": "Ziemniaki",
+        "nameI18n": {
+          "PL": "Ziemniaki",
+          "UA": "Картопля",
+          "RU": "Картофель",
+          "EN": "Potatoes"
+        },
+        "emoji": "🥔",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 4.5,
+        "stock": 1200,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Cebula",
+        "nameI18n": {
+          "PL": "Cebula",
+          "UA": "Цибуля",
+          "RU": "Лук",
+          "EN": "Onion"
+        },
+        "emoji": "🧅",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 5,
+        "stock": 780,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Kapusta",
+        "nameI18n": {
+          "PL": "Kapusta",
+          "UA": "Капуста",
+          "RU": "Капуста",
+          "EN": "Cabbage"
+        },
+        "emoji": "🥬",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 5.5,
+        "stock": 420,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Bakłażan",
+        "nameI18n": {
+          "PL": "Bakłażan",
+          "UA": "Баклажан",
+          "RU": "Баклажан",
+          "EN": "Eggplant"
+        },
+        "emoji": "🍆",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 11,
+        "stock": 245,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Papryka słodka",
+        "nameI18n": {
+          "PL": "Papryka słodka",
+          "UA": "Перець солодкий",
+          "RU": "Перец сладкий",
+          "EN": "Bell Pepper"
+        },
+        "emoji": "🫑",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 13.5,
+        "stock": 380,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Cukinia",
+        "nameI18n": {
+          "PL": "Cukinia",
+          "UA": "Кабачок",
+          "RU": "Кабачок",
+          "EN": "Zucchini"
+        },
+        "emoji": "🥒",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 8.5,
+        "stock": 290,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Dynia",
+        "nameI18n": {
+          "PL": "Dynia",
+          "UA": "Гарбуз",
+          "RU": "Тыква",
+          "EN": "Pumpkin"
+        },
+        "emoji": "🎃",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 6,
+        "stock": 650,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Buraki",
+        "nameI18n": {
+          "PL": "Buraki",
+          "UA": "Буряк",
+          "RU": "Свекла",
+          "EN": "Beets"
+        },
+        "emoji": "🥕",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 5.5,
+        "stock": 480,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Rzodkiewka",
+        "nameI18n": {
+          "PL": "Rzodkiewka",
+          "UA": "Редиска",
+          "RU": "Редис",
+          "EN": "Radish"
+        },
+        "emoji": "🥕",
+        "category": "vegetables-fruits",
+        "unit": "pęczek",
+        "price": 7,
+        "stock": 150,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Brokuł",
+        "nameI18n": {
+          "PL": "Brokuł",
+          "UA": "Броколі",
+          "RU": "Брокколи",
+          "EN": "Broccoli"
+        },
+        "emoji": "🥦",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 10.5,
+        "stock": 175,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Kalafior",
+        "nameI18n": {
+          "PL": "Kalafior",
+          "UA": "Цвітна капуста",
+          "RU": "Цветная капуста",
+          "EN": "Cauliflower"
+        },
+        "emoji": "🥦",
+        "category": "vegetables-fruits",
+        "unit": "szt",
+        "price": 9.5,
+        "stock": 160,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Czosnek",
+        "nameI18n": {
+          "PL": "Czosnek",
+          "UA": "Часник",
+          "RU": "Чеснок",
+          "EN": "Garlic"
+        },
+        "emoji": "🧄",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 18,
+        "stock": 95,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Jabłka Gala",
+        "nameI18n": {
+          "PL": "Jabłka Gala",
+          "UA": "Яблука Гала",
+          "RU": "Яблоки Гала",
+          "EN": "Gala Apples"
+        },
+        "emoji": "🍎",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 7.5,
+        "stock": 890,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Truskawki",
+        "nameI18n": {
+          "PL": "Truskawki",
+          "UA": "Полуниці",
+          "RU": "Клубника",
+          "EN": "Strawberries"
+        },
+        "emoji": "🍓",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 18,
+        "stock": 120,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Gruszki",
+        "nameI18n": {
+          "PL": "Gruszki",
+          "UA": "Груші",
+          "RU": "Груши",
+          "EN": "Pears"
+        },
+        "emoji": "🍐",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 8.5,
+        "stock": 520,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Śliwki",
+        "nameI18n": {
+          "PL": "Śliwki",
+          "UA": "Сливи",
+          "RU": "Сливы",
+          "EN": "Plums"
+        },
+        "emoji": "🍑",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 9,
+        "stock": 340,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Jagody",
+        "nameI18n": {
+          "PL": "Jagody",
+          "UA": "Чорниця",
+          "RU": "Черника",
+          "EN": "Blueberries"
+        },
+        "emoji": "🫐",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 22,
+        "stock": 80,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Maliny",
+        "nameI18n": {
+          "PL": "Maliny",
+          "UA": "Малина",
+          "RU": "Малина",
+          "EN": "Raspberries"
+        },
+        "emoji": "🍒",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 20,
+        "stock": 65,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Czereśnie",
+        "nameI18n": {
+          "PL": "Czereśnie",
+          "UA": "Черешня",
+          "RU": "Черешня",
+          "EN": "Cherries"
+        },
+        "emoji": "🍒",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 16.5,
+        "stock": 185,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Pietruszka",
+        "nameI18n": {
+          "PL": "Pietruszka",
+          "UA": "Петрушка",
+          "RU": "Петрушка",
+          "EN": "Parsley"
+        },
+        "emoji": "🌿",
+        "category": "herbs-spices",
+        "unit": "pęczek",
+        "price": 4.5,
+        "stock": 240,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Koperek",
+        "nameI18n": {
+          "PL": "Koperek",
+          "UA": "Кріп",
+          "RU": "Укроп",
+          "EN": "Dill"
+        },
+        "emoji": "🌿",
+        "category": "herbs-spices",
+        "unit": "pęczek",
+        "price": 4,
+        "stock": 220,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Bazylia",
+        "nameI18n": {
+          "PL": "Bazylia",
+          "UA": "Базилік",
+          "RU": "Базилик",
+          "EN": "Basil"
+        },
+        "emoji": "🌿",
+        "category": "herbs-spices",
+        "unit": "pęczek",
+        "price": 6,
+        "stock": 180,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Rukola",
+        "nameI18n": {
+          "PL": "Rukola",
+          "UA": "Рукола",
+          "RU": "Руккола",
+          "EN": "Arugula"
+        },
+        "emoji": "🥬",
+        "category": "herbs-spices",
+        "unit": "kg",
+        "price": 8.5,
+        "stock": 140,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Szpinak",
+        "nameI18n": {
+          "PL": "Szpinak",
+          "UA": "Шпинат",
+          "RU": "Шпинат",
+          "EN": "Spinach"
+        },
+        "emoji": "🥬",
+        "category": "herbs-spices",
+        "unit": "kg",
+        "price": 7.5,
+        "stock": 210,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Pieczarki",
+        "nameI18n": {
+          "PL": "Pieczarki",
+          "UA": "Печериці",
+          "RU": "Шампиньоны",
+          "EN": "Button Mushrooms"
+        },
+        "emoji": "🍄",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 15,
+        "stock": 125,
+        "isAvailable": true,
+        "sameAs": null
+      },
+      {
+        "name": "Boczniaki",
+        "nameI18n": {
+          "PL": "Boczniaki",
+          "UA": "Гливи",
+          "RU": "Вешенки",
+          "EN": "Oyster Mushrooms"
+        },
+        "emoji": "🍄",
+        "category": "vegetables-fruits",
+        "unit": "kg",
+        "price": 16.5,
+        "stock": 95,
+        "isAvailable": true,
+        "sameAs": null
+      }
+    ]
+  }
+}
